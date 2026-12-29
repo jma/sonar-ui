@@ -17,7 +17,7 @@ the Swiss Open Access Repository. It is made with [Angular](https://angular.dev)
 
 ## Requirements
 
-- [Node.js 24](https://nodejs.org/)
+- [Node.js 26](https://nodejs.org/)
 - [pnpm 12](https://pnpm.io/) (the exact version is set in the `packageManager`
   field of `package.json`)
 - [sonar](https://github.com/rero/sonar) installed and running on

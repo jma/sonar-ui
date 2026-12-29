@@ -13,7 +13,7 @@
 - Optimus UI (components and theme), ngx-translate 18, Formly 11
 - `@rero/ng-core` 22, with its `@rero/ng-core/editor` and
   `@rero/ng-core/katex` secondary entry points
-- Node 24 (matches `.github/workflows/`)
+- Node 26 (matches `.github/workflows/`)
 - pnpm 12, pinned by the `packageManager` field of `package.json`
 
 ## Architecture principles
